@@ -16,4 +16,17 @@ describe('toggleLed', () => {
         const state2 = getLedState();
         expect(state2).toBe(!state1);
     });
+
+    // PASSING TEST CASE
+    // Even # toggles should return to the original state
+    it('should return to original state after even number of toggles', () => {
+        const initial = getLedState();
+
+        // 6 toggles (even)
+        for (let i = 0; i < 6; i++) {
+            toggleLed();
+        }
+
+        expect(getLedState()).toBe(initial);
+    });
 });
