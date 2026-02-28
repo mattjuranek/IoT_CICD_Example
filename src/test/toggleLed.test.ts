@@ -19,11 +19,11 @@ describe('toggleLed', () => {
 
     // PASSING TEST CASE
     // Even # toggles should return to the original state
-    it('should return to the original state after an even number of toggles', () => {
+    it('should return to original state after even number of toggles', () => {
         const initial = getLedState();
 
         // 6 toggles (even)
-        for (let i = 0; i < 5; i++) {
+        for (let i = 0; i < 6; i++) {
             toggleLed();
         }
 
