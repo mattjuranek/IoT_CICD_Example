@@ -29,4 +29,17 @@ describe('toggleLed', () => {
 
         expect(getLedState()).toBe(initial);
     });
+
+    // FAILING TEST CASE
+    // Odd # toggles should end in the opposite state
+    it('should end in opposite state after odd number of toggles', () => {
+        const initial = getLedState();
+
+        // 9 toggles (odd)
+        for (let i = 0; i < 9; i++) {
+            toggleLed();
+        }
+
+        expect(getLedState()).toBe(initial);   // Should be !initial
+    });
 });
